@@ -13,12 +13,12 @@ proxies:
   sni: docs.microsoft.com
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: 5641sdds.df6h451rh.xin
+  server: 243ebfd7-tpneo0-tph9hh-tng5.hk3.hyhuawei.com
   port: 443
   udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
+  type: hysteria2
+  password: 2ec58858-976b-11ea-82ef-f23c9164ca5d
+  sni: 243ebfd7-tpneo0-tph9hh-tng5.hk3.hyhuawei.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
