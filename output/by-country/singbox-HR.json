@@ -12,10 +12,7 @@
       "tls": {
         "enabled": true,
         "server_name": "pages-q2dd.sagereef.org",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ]
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
@@ -54,7 +51,14 @@
       "tls": {
         "enabled": true,
         "server_name": "shop-2pbd.sagereef.org",
-        "insecure": false
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "grpc",

@@ -38,6 +38,7 @@ proxies:
   tls: true
   servername: shop-2pbd.sagereef.org
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
