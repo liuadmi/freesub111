@@ -6,15 +6,20 @@
     {
       "type": "vmess",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.17.147.222",
-      "server_port": 80,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "server": "US032024.ssgreen.org",
+      "server_port": 443,
+      "uuid": "124b31ea-42e6-44cd-9f8a-460c1c681a18",
       "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "US032024.ssgreen.org",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
-        "path": "/ws",
+        "path": "/wes",
         "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
+          "Host": "US032024.ssgreen.org"
         }
       }
     },
