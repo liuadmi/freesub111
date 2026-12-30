@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 01 (家宽) - xiaohe",
-      "server": "157.173.18.91",
+      "tag": "🇦🇱 AL 01 - xiaohe",
+      "server": "11a3aet.al1.safetunn.shop",
       "server_port": 443,
-      "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
+      "uuid": "3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "rheinmode.rtxownerez.com",
+        "server_name": "11a3aet.al1.safetunn.shop",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
-          "short_id": "569eb4ca6edbd45f"
+          "public_key": "7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI",
+          "short_id": "8a554f2a5bffb13f"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (家宽) - xiaohe"
+        "🇦🇱 AL 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (家宽) - xiaohe"
+        "🇦🇱 AL 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
